@@ -1,0 +1,6 @@
+{
+  "name": "rocker-tidyverse",
+  "build": {
+    "dockerfile": "Dockerfile"
+  }
+}
